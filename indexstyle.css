@@ -1,0 +1,92 @@
+body {
+	background-color: lightblue;
+	margin: auto;
+	width: 1000px;
+}
+
+h1, nav a, .home, .facts, .copyright, .figures, #sum {
+	text-align: center;
+}
+
+header {
+	color: darkgreen;
+	font-family: Courier New;
+	padding: 10px;
+	border-bottom: solid green 2px;
+}
+
+nav a {
+	text-decoration: none;
+	color: seagreen;
+	font-size: 150%;
+	padding: 10px;
+	font-style: italic;
+	font-weight: bold;
+}
+
+nav a:hover {
+	background-color:white;
+	color: black;
+}
+
+.content {
+	color: #002aa8;
+	padding: 5px;
+	background-color: #7887AB;
+}	
+
+#theory::first-letter {
+	font-size: 20px;
+	color: #002aa8;
+	font-weight: bold;
+	margin-right: 1px;
+}
+
+.evidence {
+	text-align: left;
+}
+
+table, th, td {
+	border: solid #002aa8 3px;
+	border-collapse: collapse;
+	padding: 10px;
+ }
+ 
+table {
+	background-color: #A0B2DA;
+}
+
+#sum { 
+	background-color: #1D3774;
+	color: seagreen;
+	padding: 5px;
+}
+
+.key {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	border-bottom: dotted black 2px;
+	padding: 10px;
+	color: #0030c2;
+	background-color: beige;
+}
+
+.p {
+	width: 600px;
+}
+
+#three {
+	padding: 15px;
+}
+
+h3 {
+	color: #002aa8;
+}
+
+.copyright {
+	font-style: oblique;
+	font-weight: bold;
+}
+
+
