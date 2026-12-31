@@ -88,9 +88,15 @@ h3 {
 	font-style: oblique;
 	font-weight: bold;
 }
-
-#sub {
+.sub {
 	color: #0000EE;
 }
-
-
+.return-profile {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
